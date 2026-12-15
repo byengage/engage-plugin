@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "byengage",
+  "displayName": "Engage",
+  "description": "Connect to your Arabic-first Engage (انجيج) suite via Remote MCP: Engage Decks, Engage Posts, Engage Chats, and Engage Calls.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create an interactive Arabic presentation in Engage Decks about our quarterly plan",
+    "Design a 5-slide Arabic carousel in Engage Posts and inspect the PNG previews",
+    "Load my unified Engage Account context and create an instant Engage Calls meeting room"
+  ],
+  "author": {
+    "name": "Engage",
+    "url": "https://byengage.com"
+  },
+  "homepage": "https://byengage.com/mcp",
+  "repository": "https://github.com/byengage/engage-plugin",
+  "license": "MIT",
+  "keywords": [
+    "engage",
+    "byengage",
+    "arabic",
+    "decks",
+    "posts",
+    "chats",
+    "calls",
+    "presentations",
+    "carousel",
+    "mcp"
+  ]
+}
