@@ -95,6 +95,21 @@ Or add it to `~/.gemini/settings.json`:
 }
 ```
 
+### Cline
+
+MCP Servers > Remote Servers, name it `engage` and paste the server URL. Or add to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "engage": {
+      "type": "streamableHttp",
+      "url": "https://mcp.byengage.com/mcp"
+    }
+  }
+}
+```
+
 ### Windsurf and Antigravity
 
 ```json
