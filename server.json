@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.byengage/engage",
+  "title": "Engage",
+  "description": "Arabic-first Engage suite: build presentations, social designs, chat drafts and meeting rooms.",
+  "version": "1.0.0",
+  "websiteUrl": "https://byengage.com/mcp",
+  "repository": {
+    "url": "https://github.com/byengage/engage-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/byengage/engage-plugin/main/assets/logo.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.byengage.com/mcp"
+    }
+  ]
+}

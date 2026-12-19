@@ -1,0 +1,9 @@
+{
+  "name": "byengage",
+  "version": "1.0.0",
+  "mcpServers": {
+    "byengage": {
+      "httpUrl": "https://mcp.byengage.com/mcp"
+    }
+  }
+}
